@@ -2,9 +2,9 @@
 # OutputFolder. Every download is checked against its independently published SHA-256; update
 # a URL and its hash together.
 #
-#   x64:   yt-dlp.exe 2026.10.26, FFmpeg 8.0.1 "essentials" (gyan.dev build, GPL v3+)
+#   x64:   yt-dlp.exe 2026.11.23, FFmpeg 8.0.1 "essentials" (gyan.dev build, GPL v3+)
 #          https://github.com/GyanD/codexffmpeg/releases/tag/8.0.1
-#   arm64: yt-dlp_arm64.exe 2026.10.26 (installed as yt-dlp.exe), FFmpeg n8.1.3 winarm64 GPL
+#   arm64: yt-dlp_arm64.exe 2026.11.23 (installed as yt-dlp.exe), FFmpeg n8.1.3 winarm64 GPL
 #          (BtbN build). BtbN keeps each month's last autobuild for two years, so pin a
 #          month-end tag: https://github.com/BtbN/FFmpeg-Builds/releases/tag/autobuild-2026-10-31-12-59
 #
@@ -22,20 +22,20 @@ $ProgressPreference = 'SilentlyContinue'
 
 $pins = @{
     x64   = @{
-        YtDlpUrl    = 'https://github.com/yt-dlp/yt-dlp/releases/download/2026.10.26/yt-dlp.exe'
-        YtDlpSha256 = 'f5389d3698ecde4ef06f4e6b1ce0294fe9ac1396228c8990b8d3416d6d177a7d'
+        YtDlpUrl    = 'https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp.exe'
+        YtDlpSha256 = '622ed48023cac1daa52a3bf3a6ac38f03514de214b5f0fa069389fd0f6d17e5c'
         FfmpegUrl    = 'https://github.com/GyanD/codexffmpeg/releases/download/8.0.1/ffmpeg-8.0.1-essentials_build.zip'
         FfmpegSha256 = 'e2aaeaa0fdbc397d4794828086424d4aaa2102cef1fb6874f6ffd29c0b88b673'
         LicenseName  = 'LICENSE'
-        Summary      = 'yt-dlp 2026.10.26 and FFmpeg 8.0.1 (x64)'
+        Summary      = 'yt-dlp 2026.11.23 and FFmpeg 8.0.1 (x64)'
     }
     arm64 = @{
-        YtDlpUrl    = 'https://github.com/yt-dlp/yt-dlp/releases/download/2026.10.26/yt-dlp_arm64.exe'
-        YtDlpSha256 = '0066dbac3c124028e2dcae2a197fccee33cd91f456313d24f7af89fd54590e98'
+        YtDlpUrl    = 'https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_arm64.exe'
+        YtDlpSha256 = '9bb324203d02970b70dab6c9f6a48bd5ff185db7859d562cdacd1dc655ccb72a'
         FfmpegUrl    = 'https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-winarm64-gpl-8.1.zip'
         FfmpegSha256 = '40029da82e02abf0d12491e23666e710b7a8943d13501594cf38e6135b95efba'
         LicenseName  = 'LICENSE.txt'
-        Summary      = 'yt-dlp 2026.10.26 and FFmpeg n8.1.3 (ARM64)'
+        Summary      = 'yt-dlp 2026.11.23 and FFmpeg n8.1.3 (ARM64)'
     }
 }
 $pin = $pins[$Arch]
