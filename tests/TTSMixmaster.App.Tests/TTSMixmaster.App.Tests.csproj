@@ -42,6 +42,7 @@
 
   <ItemGroup>
     <!-- Versions come from Directory.Packages.props, shared with src/TTSMixmaster.App. -->
+    <PackageReference Include="Microsoft.Windows.AI.MachineLearning" />
     <PackageReference Include="Microsoft.Windows.SDK.BuildTools" />
     <PackageReference Include="Microsoft.WindowsAppSDK" />
   </ItemGroup>
